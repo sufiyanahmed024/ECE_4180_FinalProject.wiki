@@ -1,4 +1,4 @@
-# Distance Sensing Robot
+# Distance Sensing Robot with Voice Control
 
 **Team Members: Sufiyan Ahmed, Ashwin Kulkarni, Chinmay Galande, Anirudh Arunkumar**
 
@@ -32,3 +32,7 @@ The robot can either be run in autonomous mode or take voice commands from the M
 Block Diagram:
 
 Insert Here
+
+## Parts List
+
+
