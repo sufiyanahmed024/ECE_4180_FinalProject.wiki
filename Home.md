@@ -45,4 +45,6 @@ Block Diagram:
 * Shadow Chassis: https://www.sparkfun.com/products/13301
 * AAA Batteries x4: https://a.co/d/3kETYpp
 
+## Schematics & Connection Guides
+
 
