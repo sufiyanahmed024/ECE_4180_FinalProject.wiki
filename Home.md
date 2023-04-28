@@ -47,4 +47,9 @@ Block Diagram:
 
 ## Schematics & Connection Guides
 
+# Setup
+
+All Devices are connected to and controlled using the Mbed. 4 AAA batteries were used as the power supply for the Mbed and the motors. View the schematic below for more details:
+
+INSERT TINKERCAD SS
 
