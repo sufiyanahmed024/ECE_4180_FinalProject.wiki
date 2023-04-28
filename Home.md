@@ -26,6 +26,8 @@ Demo: add link
 Over time, many different types of autonomous robots have entered the market, each with different uses and purposes. Some are just toys used purely for entertainment. Some have actual functions, such as a Roomba which uses sensors and cameras to detect its surroundings and navigate them whilst vacuuming. Using this as the primary motivation behind our project, we came up with the idea of designing a robot that will be able to autonomously navigate its surroundings and avoid obstacles, as well as be manually controlled using voice commands.
 
 Click below to view video of a Roomba:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 ![](https://youtu.be/sbr1hfgwJ0A)
 
 The robot can either be run in autonomous mode or take voice commands from the MIT App Inventor. In autonomous mode, it will be using the UltraSonic sensor to detect the distance between it and any objects in front of it. Once it detects an object within around 25 cm, it will change direction and then start moving in a straight line once again. It can also take basic voice commands such as "Forward" and "Reverse" from a voice control app developed on MIT app inventor which is sent over Bluetooth to the HC05 Bluetooth module, which then is sent to the Mbed and controls the movement of the robot.
