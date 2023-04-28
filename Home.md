@@ -14,8 +14,8 @@ Demo: add link
 
 ## Table of Contents
 
-* [Introduction](##Introduction)
-* [Parts List](##PartsList)
+* [Introduction](#Introduction)
+* [Parts List](#PartsList)
 * [Schematics & Connection Guides](##Schematics & Connection Guides)
 * [Source Code](##Source Code)
 * [Conclusion & Future](##Conclusion & Future)
