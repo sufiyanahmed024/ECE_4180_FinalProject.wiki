@@ -27,7 +27,7 @@ Over time, many different types of autonomous robots have entered the market, ea
 
 Click below to view video of a Roomba:
 
-[![Roomba](https://img.youtube.com/vi/tZ0bq-jIg-o&ab_channel=irobot.jpg)](https://www.youtube.com/watch?v=tZ0bq-jIg-o&ab_channel=iRobot "Roomba# ")
+[![Roomba](https://img.youtube.com/vi/tZ0bq-jIg.jpg)](https://www.youtube.com/watch?v=tZ0bq-jIg-o&ab_channel=iRobot "Roomba# ")
 
 The robot can either be run in autonomous mode or take voice commands from the MIT App Inventor. In autonomous mode, it will be using the UltraSonic sensor to detect the distance between it and any objects in front of it. Once it detects an object within around 25 cm, it will change direction and then start moving in a straight line once again. It can also take basic voice commands such as "Forward" and "Reverse" from a voice control app developed on MIT app inventor which is sent over Bluetooth to the HC05 Bluetooth module, which then is sent to the Mbed and controls the movement of the robot.
 
