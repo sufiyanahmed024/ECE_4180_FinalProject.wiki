@@ -49,15 +49,41 @@ Block Diagram:
 
 ## Schematics & Connection Guides
 
-### Setup
+**Setup**
 
 All Devices are connected to and controlled using the Mbed. 4 AAA batteries were used as the power supply for the Mbed and the motors. View the schematic below for more details:
 
-### Schematic
+**Schematic**
 
 INSERT TINKERCAD SS
 
-### Connection Tables
+**Connection Tables**
+
+Mbed to Bluetooth
+
+| Bluetooth | Mbed | Batteries |
+| --- | --- | --- |
+| GND | GND | GND |
+
+
+Mbed to Motor Driver and Motors
+
+| H-Bridge | Mbed | Motor 1 | Motor 2 |  Batteries |
+| --- | --- | --- | --- | --- |
+| VM | | | | 9V |
+| VCC | VOUT | | | |
+| A01 | | + | | |
+| A02 | | - | | |
+| B01 | | | + | |
+| B02 | | | - | |
+| PWMA | P21 | | | |
+| PWMB | P22 | | | |
+| A1 | P5 | | | |
+| A2 | P6 | | | |
+| B1 | P13 | | | |
+| B2 | P14 | | | |
+| STBY | VOUT | | | |
+| GND | GND | | | GND |
 
 
 
