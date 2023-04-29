@@ -64,7 +64,11 @@ Mbed to Bluetooth
 | Bluetooth | Mbed | Batteries |
 | --- | --- | --- |
 | GND | GND | GND |
-
+| TX | (RX)P27 | |
+| RX | (TX)P28 | |
+| EN | | |
+| STATE | | |
+| VCC | VOUT | |
 
 Mbed to Motor Driver and Motors
 
