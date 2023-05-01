@@ -104,7 +104,7 @@ Mbed to Ultrasonic Sensor
 Mbed to Class D Amp to Speaker
 
 | Class D Amp | Mbed | Speaker | Batteries |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 
 Mbed to uLCD
 
