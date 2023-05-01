@@ -42,6 +42,8 @@ Block Diagram:
 * Jumper Wires: https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/11026, https://www.sparkfun.com/products/12794
 * Ultrasonic Sensor (HC-SR04): https://www.digikey.com/en/products/detail/osepp-electronics-ltd/HC-SR04/11198533
 * H-Bridge (SparkFun Motor Driver): https://www.sparkfun.com/products/14450
+* uLCD-144-G2 128: https://www.sparkfun.com/products/11377
+* Speaker: https://www.sparkfun.com/products/11089
 * DC Motor (DG01D) x2: https://www.sparkfun.com/products/13302
 * Rubber Wheels x2: https://www.sparkfun.com/products/13259
 * Shadow Chassis: https://www.sparkfun.com/products/13301
@@ -90,4 +92,12 @@ Mbed to Motor Driver and Motors
 | GND | GND | | | GND |
 
 
+Mbed to Ultrasonic Sensor
+
+| Ultrasonic Sensor | Mbed | Batteries |
+| --- | --- | --- |
+| VCC | VOUT | |
+| GND | GND | GND |
+| TRIG | P7 | |
+| ECHO | P8 | |
 
