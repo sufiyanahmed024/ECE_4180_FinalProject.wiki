@@ -84,10 +84,10 @@ Mbed to Motor Driver and Motors
 | B02 | | | - | |
 | PWMA | P21 | | | |
 | PWMB | P22 | | | |
-| A1 | P5 | | | |
-| A2 | P6 | | | |
-| B1 | P13 | | | |
-| B2 | P14 | | | |
+| AI1 | P5 | | | |
+| AI2 | P6 | | | |
+| BI1 | P13 | | | |
+| BI2 | P14 | | | |
 | STBY | VOUT | | | |
 | GND | GND | | | GND |
 
