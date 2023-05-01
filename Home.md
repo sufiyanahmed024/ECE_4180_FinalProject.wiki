@@ -101,3 +101,12 @@ Mbed to Ultrasonic Sensor
 | TRIG | P7 | |
 | ECHO | P8 | |
 
+Mbed to Class D Amp to Speaker
+
+| Class D Amp | Mbed | Speaker | Batteries |
+| --- | --- | --- | --- | --- |
+
+Mbed to uLCD
+
+| uLCD | Mbed | Batteries |
+| --- | --- | --- |
