@@ -122,3 +122,8 @@ Mbed to uLCD
 | RX | (TX)P9 | |
 | TX | (RX)P10 | |
 | RST | P30 | |
+
+## Source Code
+
+main.cpp
+https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/main.cpp
