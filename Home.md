@@ -10,7 +10,7 @@ Presentation: add link
 
 Demo: add link
 
-**INSERT IMAGE OF ROBOT**
+![](https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/robot.png)
 
 ## Table of Contents
 
