@@ -57,7 +57,7 @@ All Devices are connected to and controlled using the Mbed. 4 AAA batteries were
 
 **Schematic**
 
-INSERT TINKERCAD SS
+![](https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/final_schem.png)
 
 **Connection Tables**
 
