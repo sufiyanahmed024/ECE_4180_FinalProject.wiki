@@ -105,6 +105,13 @@ Mbed to Class D Amp to Speaker
 
 | Class D Amp | Mbed | Speaker | Batteries |
 | --- | --- | --- | --- |
+| PWR- | GND | | GND |
+| PWR+ | VOUT | | |
+| IN- | GND | | GND |
+| IN+ | P26 | | |
+| OUT- | | - | |
+| OUT+ | | + | |
+| S | PX(fill) | | |
 
 Mbed to uLCD
 
