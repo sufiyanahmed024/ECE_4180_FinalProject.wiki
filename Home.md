@@ -19,7 +19,6 @@ Demo: add link
 * [Schematics & Connection Guides](#Schematics--Connection-Guides)
 * [Source Code](#Source-Code)
 * [Conclusion & Future](#Conclusion--Future)
-* [References](##References)
 
 ## Introduction
 
@@ -544,4 +543,4 @@ int main() {
 ```
 
 ## Conclusion & Future
-
+Through various inspirations, the idea of our robot was made and developed. It is able to be controlled via an app using voice commands or run autonomously using the ultrasonic sensor. It will also make sounds and have an LCD display that reacts based on its behavior, such as if it detects an object or which direction it is moving. For most cases this is sufficient, but since it only has one front sensor, it is possible that if the angle is off, the robot can approach a wall and collide before detection. This leads to some additional improvements that can be made in the future, such as:
