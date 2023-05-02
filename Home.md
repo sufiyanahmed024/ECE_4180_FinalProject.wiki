@@ -6,7 +6,7 @@
 
 Watch Presentation/Demo below:
 
-Presentation: add link
+Presentation: https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/presentation_slides_4180_final.pptx
 
 Demo: add link
 
