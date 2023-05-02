@@ -57,7 +57,7 @@ All Devices are connected to and controlled using the Mbed. 4 AAA batteries were
 
 **Schematic**
 
-![](https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/final_bb_schem.png)
+![](https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/final_bb.png)
 
 **Connection Tables**
 
