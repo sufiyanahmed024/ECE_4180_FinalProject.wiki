@@ -57,7 +57,7 @@ All Devices are connected to and controlled using the Mbed. 4 AAA batteries were
 
 **Schematic**
 
-![](https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/final_schem.png)
+![](https://github.com/sufiyanahmed024/ECE_4180_FinalProject/blob/main/final_bb_schem.png)
 
 **Connection Tables**
 
@@ -117,3 +117,8 @@ Mbed to uLCD
 
 | uLCD | Mbed | Batteries |
 | --- | --- | --- |
+| GND | GND | GND |
+| 5V | VU | | 
+| RX | (TX)P9 | |
+| TX | (RX)P10 | |
+| RST | P30 | |
